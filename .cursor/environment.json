@@ -1,0 +1,11 @@
+{
+  "name": "OSSU Bioinformatics Docs",
+  "install": "sudo apt-get update -qq && sudo apt-get install -y -qq python3-venv && python3 -m venv .venv && ./.venv/bin/pip install --quiet --upgrade pip grip && npm config set prefix \"$HOME/.npm-global\" && npm install -g markdownlint-cli",
+  "terminals": [
+    {
+      "name": "docs-preview",
+      "command": "./.venv/bin/grip README.md 0.0.0.0:6419"
+    }
+  ],
+  "ports": [6419]
+}

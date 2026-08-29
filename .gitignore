@@ -1,0 +1,9 @@
+# Python virtual environment (created by the dev environment install step)
+.venv/
+
+# Local tooling / caches
+node_modules/
+.grip/
+
+# OS / editor cruft
+.DS_Store
